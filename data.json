@@ -1,0 +1,307 @@
+[
+  {
+    "nome": "React",
+    "descricao": "Uma biblioteca JavaScript declarativa, eficiente e flexível para criar interfaces de usuário baseadas em componentes.",
+    "data_criacao": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "frontend",
+      "biblioteca",
+      "UI",
+      "componentes"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Um ambiente de execução JavaScript assíncrono e orientado a eventos, usado para construir aplicações de rede escaláveis e backends.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "assíncrono",
+      "servidor"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Um banco de dados NoSQL orientado a documentos, conhecido por sua escalabilidade e flexibilidade na estrutura de dados.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "NoSQL",
+      "documento",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Spring Boot",
+    "descricao": "Um framework que facilita a criação de aplicações Spring de forma autônoma e pronta para produção, com configuração mínima.",
+    "data_criacao": "2014",
+    "link": "https://spring.io/projects/spring-boot",
+    "tags": [
+      "framework",
+      "backend",
+      "microserviços",
+      "Java"
+    ]
+  },
+  {
+    "nome": "Go (Golang)",
+    "descricao": "Uma linguagem de programação compilada, concorrente e tipada estaticamente, desenvolvida pelo Google, ideal para sistemas e microsserviços.",
+    "data_criacao": "2009",
+    "link": "https://golang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "concorrência",
+      "backend"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Um poderoso sistema de banco de dados relacional e de código aberto, conhecido por sua robustez e conformidade com padrões SQL.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "SQL",
+      "open-source",
+      "relacional"
+    ]
+  },
+  {
+    "nome": "Angular",
+    "descricao": "Um framework de desenvolvimento de aplicações web baseado em TypeScript, mantido pelo Google, focado em Single Page Applications (SPAs) complexas.",
+    "data_criacao": "2016",
+    "link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "TypeScript",
+      "SPA"
+    ]
+  },
+  {
+    "nome": "AWS (Amazon Web Services)",
+    "descricao": "A plataforma de nuvem mais abrangente e amplamente adotada do mundo, oferecendo mais de 200 serviços completos de data centers globais.",
+    "data_criacao": "2006",
+    "link": "https://aws.amazon.com/",
+    "tags": [
+      "nuvem",
+      "infraestrutura",
+      "serviços",
+      "IaaS",
+      "cloud computing"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Uma plataforma que utiliza contêineres para empacotar aplicações e suas dependências, garantindo que rodem de forma consistente em qualquer ambiente.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "contêineres",
+      "virtualização",
+      "DevOps",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Kubernetes",
+    "descricao": "Um sistema de código aberto para automatizar a implantação, o dimensionamento e o gerenciamento de aplicações em contêineres.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "contêineres",
+      "DevOps",
+      "cluster"
+    ]
+  },
+  {
+    "nome": "Git",
+    "descricao": "Sistema de controle de versão distribuído e de código aberto, projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência.",
+    "data_criacao": "2005",
+    "link": "https://git-scm.com/",
+    "tags": [
+      "controle de versão",
+      "SCM",
+      "ferramenta",
+      "colaboração"
+    ]
+  },
+  {
+    "nome": "TypeScript",
+    "descricao": "Um superset tipado de JavaScript que compila para JavaScript puro, adicionando recursos de tipagem estática opcional para grandes aplicações.",
+    "data_criacao": "2012",
+    "link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "superset",
+      "tipagem",
+      "desenvolvimento web"
+    ]
+  },
+  {
+    "nome": "Scrum",
+    "descricao": "Um framework ágil para desenvolver, entregar e manter produtos complexos, focado em iterações curtas e feedback contínuo.",
+    "data_criacao": "1990",
+    "link": "https://www.scrum.org/",
+    "tags": [
+      "metodologia",
+      "ágil",
+      "gerenciamento",
+      "projetos",
+      "framework"
+    ]
+  },
+  {
+    "nome": "Jenkins",
+    "descricao": "Um servidor de automação open source amplamente utilizado para construir, testar e implantar software de forma contínua (CI/CD).",
+    "data_criacao": "2011",
+    "link": "https://www.jenkins.io/",
+    "tags": [
+      "CI/CD",
+      "automação",
+      "integração contínua",
+      "DevOps"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Um broker de mensagens distribuído e escalável, projetado para lidar com grandes volumes de dados em tempo real (streaming de eventos).",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "mensageria",
+      "streaming",
+      "distribuído",
+      "big data"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Um framework progressivo para a construção de interfaces de usuário, conhecido por sua facilidade de integração e curva de aprendizado suave.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "reatividade",
+      "SPA",
+      "biblioteca"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Um banco de dados de estrutura de dados em memória (in-memory) de código aberto, usado como cache, broker de mensagens e banco de dados primário.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "chave-valor",
+      "in-memory"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Uma ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar recursos de infraestrutura de forma segura e eficiente.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "IaC",
+      "DevOps",
+      "provisionamento",
+      "ferramenta",
+      "cloud"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Uma linguagem de programação moderna e concisa, estaticamente tipada, que roda na Máquina Virtual Java (JVM) e é popular no desenvolvimento Android.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "JVM",
+      "mobile",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Nginx",
+    "descricao": "Um servidor HTTP de alto desempenho, proxy reverso, proxy de e-mail e balanceador de carga, conhecido por sua eficiência e baixo uso de recursos.",
+    "data_criacao": "2004",
+    "link": "https://www.nginx.com/",
+    "tags": [
+      "servidor web",
+      "proxy reverso",
+      "balanceamento de carga",
+      "infraestrutura"
+    ]
+  },
+  {
+    "nome": "TensorFlow",
+    "descricao": "Uma biblioteca de software livre para aprendizado de máquina e inteligência artificial, desenvolvida pelo Google, amplamente usada em pesquisa e produção.",
+    "data_criacao": "2015",
+    "link": "https://www.tensorflow.org/",
+    "tags": [
+      "machine learning",
+      "biblioteca",
+      "deep learning",
+      "IA"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Um serviço de computação serverless orientado a eventos que executa código em resposta a eventos sem a necessidade de provisionar ou gerenciar servidores.",
+    "data_criacao": "2014",
+    "link": "https.aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "computação",
+      "FaaS",
+      "nuvem"
+    ]
+  },
+  {
+    "nome": "Jest",
+    "descricao": "Um framework de testes JavaScript agradável e com foco na simplicidade, geralmente usado para testar códigos React e Node.js.",
+    "data_criacao": "2014",
+    "link": "https://jestjs.io/",
+    "tags": [
+      "testing",
+      "framework",
+      "JavaScript",
+      "unitário"
+    ]
+  },
+  {
+    "nome": "Flutter",
+    "descricao": "Um SDK de UI do Google para a criação de aplicações nativas, compiladas e visualmente atraentes para mobile, web e desktop a partir de um único código-fonte.",
+    "data_criacao": "2017",
+    "link": "https://flutter.dev/",
+    "tags": [
+      "mobile",
+      "framework",
+      "cross-platform",
+      "Dart",
+      "frontend"
+    ]
+  },
+  {
+    "nome": "Neo4j",
+    "descricao": "O principal banco de dados de grafo nativo, projetado para armazenar, gerenciar e analisar dados altamente conectados e complexos.",
+    "data_criacao": "2007",
+    "link": "https://neo4j.com/",
+    "tags": [
+      "banco de dados",
+      "NoSQL",
+      "grafo",
+      "relacionamentos"
+    ]
+  }
+]

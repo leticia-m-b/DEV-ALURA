@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Pathway+Gothic+One&display=swap');
+
+:root {
+    --primary-color: rgba(2, 43, 26, 0.575);
+    --secondary-color: rgba(63, 6, 6, 0.575);
+    --tertiary-color: rgba(0, 0, 0, 0.575);
+    --quaternary-color: rgba(0, 0, 0, 0.575);
+    --bg-color: rgba(255, 255, 255, 0.575);
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+    font-family: "Pathway Gothic One", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #039c4d;
+    border-radius: 8px;
+    box-shadow: 0 2pxh 4px rgba(0,0,0,0.1);
+}
+
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #000000;
+}
+
+#search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-input {
+    width: 50%;
+    padding: 10px;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+}
+
+.search-button {
+    padding: 10px 20px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-button:hover {
+    opacity: 0.9;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    color: #fffdfd;
+}
